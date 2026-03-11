@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Béisbol Pro - El Rey de los Deportes</title>
+    <meta name="description"
+        content="Descubre la historia, reglas y leyendas del béisbol en nuestra plataforma premium.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">BÉISBOL<span>PRO</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#reglas">Reglas</a></li>
+                <li><a href="#leyendas">Leyendas</a></li>
+            </ul>
+        </nav>
+        <a href="#contacto" class="cta-button" style="padding: 0.6rem 1.5rem; font-size: 0.8rem;">Suscribirse</a>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>PASIÓN <span>DIAMANTE.</span></h1>
+            <p>Siente la adrenalina del juego perfecto. Explora la profundidad táctica y la historia legendaria del
+                béisbol.</p>
+            <a href="#historia" class="cta-button">Explorar el Juego</a>
+        </section>
+
+        <section id="historia">
+            <h2 class="section-title">Nuestra <span>Historia</span></h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Orígenes</h3>
+                    <p>Desde los campos de Cooperstown hasta la profesionalización global, el béisbol ha evolucionado
+                        como el pasatiempo nacional.</p>
+                </div>
+                <div class="card">
+                    <h3>La Era de Oro</h3>
+                    <p>La época de los grandes jonroneros y la consolidación de las ligas mayores como el estándar del
+                        deporte mundial.</p>
+                </div>
+                <div class="card">
+                    <h3>Impacto Global</h3>
+                    <p>El béisbol hoy une continentes, desde la pasión en el Caribe hasta la precisión técnica en Japón
+                        y Corea.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reglas" style="background: var(--surface);">
+            <h2 class="section-title">El <span>Arte</span> del Juego</h2>
+            <div class="grid">
+                <div class="card">
+                    <div
+                        style="height: 200px; background: url('https://images.unsplash.com/photo-1508344928928-7165b67de128?auto=format&fit=crop&q=80&w=800') center/cover; border-radius: 12px; margin-bottom: 1.5rem;">
+                    </div>
+                    <h3>El Lanzamiento</h3>
+                    <p>La batalla estratégica entre el lanzador y el bateador es el corazón de cada jugada.</p>
+                </div>
+                <div class="card">
+                    <div
+                        style="height: 200px; background: url('https://images.unsplash.com/photo-1562077772-3bd90403f7f0?auto=format&fit=crop&q=80&w=800') center/cover; border-radius: 12px; margin-bottom: 1.5rem;">
+                    </div>
+                    <h3>El Cuadrangular</h3>
+                    <p>El momento máximo de gloria donde la fuerza y la técnica se encuentran para cruzar la barda.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="leyendas">
+            <h2 class="section-title">Iconos <span>Eternos</span></h2>
+            <div class="grid" id="legends-grid">
+                <!-- Se poblará con JS -->
+            </div>
+        </section>
+
+        <section id="contacto" style="text-align: center;">
+            <h2 class="section-title">Únete al <span>Club</span></h2>
+            <p style="margin-bottom: 3rem; color: var(--text-muted);">Recibe las últimas noticias y análisis tácticos
+                directamente en tu bandeja.</p>
+            <form id="newsletter-form"
+                style="display: flex; gap: 1rem; max-width: 600px; margin: 0 auto; flex-wrap: wrap; justify-content: center;">
+                <input type="email" placeholder="Tu email" required
+                    style="padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid var(--border); background: var(--surface); color: white; flex: 1; min-width: 250px; outline: none;">
+                <button type="submit" class="cta-button" style="border: none; cursor: pointer;">Registrarme</button>
+            </form>
+        </section>
+    </main>
+
+    <footer
+        style="padding: 4rem 2rem; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted);">
+        <p>&copy; 2026 Béisbol Pro. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Chatbot UI -->
+    <div id="chatbot-container">
+        <div id="chat-window" class="chat-window hidden">
+            <div class="chat-header">
+                <h3>Asistente de Béisbol</h3>
+                <button id="close-chat">&times;</button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot">¡Hola! Soy tu asistente experto en béisbol. ¿En qué puedo ayudarte hoy?</div>
+            </div>
+            <form id="chat-input-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Pregunta sobre reglas, historia..." autocomplete="off">
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+        <div id="chat-trigger" class="baseball-trigger">
+            <div class="stitch left"></div>
+            <div class="stitch right"></div>
+        </div>
+    </div>
+
+    <script src="script.js?v=11"></script>
+</body>
+
+</html>
