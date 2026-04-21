@@ -1,0 +1,4 @@
+# Ignore backend folder and python environments
+backend/
+__pycache__/
+*.pyc
