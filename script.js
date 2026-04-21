@@ -136,7 +136,7 @@ if (chatTrigger && chatWindow) {
       try {
         // IMPORTANTE: Cuando despliegues en Hugging Face, cambia esta URL por la de tu Space.
         // Ejemplo: const backendUrl = 'https://TU_USUARIO-TU_SPACE.hf.space/chat';
-        const backendUrl = 'http://localhost:7860/chat';
+        const backendUrl = 'https://deshot-chat-bot.hf.space/chat';
         
         const response = await fetch(backendUrl, {
           method: 'POST',
