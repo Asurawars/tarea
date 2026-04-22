@@ -135,7 +135,6 @@ if (chatTrigger && chatWindow) {
 
       try {
         // IMPORTANTE: Cuando despliegues en Hugging Face, cambia esta URL por la de tu Space.
-        // Ejemplo: const backendUrl = 'https://TU_USUARIO-TU_SPACE.hf.space/chat';
         const backendUrl = 'https://deshot-chat-bot.hf.space/chat';
         
         const response = await fetch(backendUrl, {
@@ -152,10 +151,14 @@ if (chatTrigger && chatWindow) {
         const loadingMsg = document.getElementById(loadingId);
         if(loadingMsg) loadingMsg.remove();
 
-        if (data.response) {
-            addMessage(data.response, 'bot');
+        const botResponse = data.response || data.respuesta;
+
+        if (botResponse) {
+            addMessage(botResponse, 'bot');
+        } else if (data.error) {
+            addMessage(`Error del servidor: ${data.error}`, 'bot');
         } else {
-            addMessage("Lo siento, ocurrió un error obteniendo la respuesta.", 'bot');
+            addMessage("Lo siento, ocurrió un error inesperado al obtener la respuesta.", 'bot');
         }
       } catch (error) {
         console.error("Error al consultar el backend RAG:", error);
